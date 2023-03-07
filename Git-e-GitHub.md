@@ -1,8 +1,8 @@
 O git é um software utilizado para a criação de um histórico de alterações em código-fonte de projetos de desenvolvimento de software. Ele permite controlar as versões de um software.
 
-    É amplemente utilizado no mercado de trabalho de desenvolvimento de softwares por permitir que os desenvolvedores de uma equipe trabalharem ao mesmo tempo no mesmo sistema/código.
+É amplemente utilizado no mercado de trabalho de desenvolvimento de softwares por permitir que os desenvolvedores de uma equipe trabalharem ao mesmo tempo no mesmo sistema/código.
 
-    Já o GitHub é uma das maiores plataformas online de trabalho colaborativo do mundo. Ele permite a hospedagem dos nossos projetos.
+Já o GitHub é uma das maiores plataformas online de trabalho colaborativo do mundo. Ele permite a hospedagem dos nossos projetos.
 
 Para aproximar vocês das práticas utilizadas no mercado de trabalho, utilizamos o git e github no CiLab. Dessa forma, recomendo que para um melhor entendimento sobre git e github vocês façam esses dois cursos disponíveis no youtube:
 
