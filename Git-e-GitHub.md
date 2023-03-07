@@ -16,16 +16,15 @@ Videos do próprio GitHub
 
 [Um pequeno vídeo explicando o que é o github](https://www.youtube.com/watch?v=w3jlJu7dt5e&feature=youtu.be)
 
-     [Git e Github Learning Resources](https://docs.github.com/en/github/getting-started-with-github/git-and-github-learning-resources)
+[Git e Github Learning Resources](https://docs.github.com/en/github/getting-started-with-github/git-and-github-learning-resources)
 
-     [Entendendo o fluxo do Github](https://guides.github.com/introduction/flow/)
+[Entendendo o fluxo do Github](https://guides.github.com/introduction/flow/)
 
-     [Como usar as filiais do Github](https://www.youtube.com/watch?v=H5GJFCP3P4Q&feature=youtu.be)
 
-     [Materiais de Treinamento Git Interactive](https://githubtraining.github.io/training-manual/#/01_getting_ready_for_class)
+[Materiais de Treinamento Git Interactive](https://githubtraining.github.io/training-manual/#/01_getting_ready_for_class)
 
-     [Laboratório de Aprendizagem do Github](https://lab.github.com/)
+[Laboratório de Aprendizagem do Github](https://lab.github.com/)
 
-     [Fórum da comunidade educacional](https://education.github.community/)
+[Fórum da comunidade educacional](https://education.github.community/)
 
-     [Fórum da Comunidade Github](https://github.community/)
+[Fórum da Comunidade Github](https://github.community/)
