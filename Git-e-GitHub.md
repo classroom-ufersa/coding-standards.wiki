@@ -4,7 +4,7 @@ O git é um software utilizado para a criação de um histórico de alterações
 
 Já o GitHub é uma das maiores plataformas online de trabalho colaborativo do mundo. Ele permite a hospedagem dos nossos projetos.
 
-Para aproximar vocês das práticas utilizadas no mercado de trabalho, utilizamos o git e github no CiLab. Dessa forma, recomendo que para um melhor entendimento sobre git e github vocês façam esses dois cursos disponíveis no youtube:
+Para aproximar vocês das práticas utilizadas no mercado de trabalho, utilizamos o git e github. Dessa forma, recomendo que para um melhor entendimento sobre git e github vocês façam esses dois cursos disponíveis no youtube:
 
 [Curso 1 - Curso de Git e Github](https://www.youtube.com/watch?v=kB5e-gTAl_s&ab_channel=DevAprender)
 
