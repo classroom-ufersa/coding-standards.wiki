@@ -19,22 +19,28 @@ Seguindo essas diretrizes, você pode criar uma estrutura de pastas de projeto b
 
 ```lua 
 
-project_name/
+meu_projeto/
 ├── src/
 │   ├── main.c
-│   ├── ui/
-│   │   ├── input.c
-│   │   └── output.c
-│   └── data/
-│       ├── storage.c
-│       └── processing.c
+│   ├── funcoes.c
+│   └── outros_arquivos.c
 ├── include/
-│   ├── ui/
-│   │   ├── input.h
-│   │   └── output.h
-│   └── data/
-│       ├── storage.h
-│       └── processing.h
-
+│   ├── funcoes.h
+│   └── outros_arquivos.h
+├── bin/
+│   └── main
+└── test/
+    ├── teste1.c
+    ├── teste2.c
+    └── outros_testes.c
 
 ```
+Neste exemplo, a pasta meu_projeto contém as pastas src, include, lib, bin e test.
+
+A pasta src contém os arquivos de código-fonte main.c, funcoes.c e outros_arquivos.c, que implementam o programa.
+
+A pasta include contém os arquivos de cabeçalho funcoes.h e outros_arquivos.h, que contêm as definições das funções e estruturas de dados usadas nos arquivos de código-fonte.
+
+A pasta bin contém o arquivo executável main, gerado pelo compilador a partir dos arquivos de código-fonte e bibliotecas do projeto.
+
+A pasta test contém os arquivos de teste teste1.c, teste2.c e outros_testes.c, que são usados ​​para verificar a funcionalidade do programa.
